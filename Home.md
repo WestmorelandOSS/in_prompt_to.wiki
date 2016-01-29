@@ -3,6 +3,7 @@
 ## Current High Level User Stories
 
 **Users** should be able to...
+* Create an **account**
 * Login
 * Add a **Writing Prompt Recommendation**
 * Have a **Writing Prompt** Randomly Chosen for them
