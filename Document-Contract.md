@@ -4,7 +4,7 @@ I am just thinking this through I want to expose __Comments__ and __Responses__ 
 
 ```json
 "user": {
-    "name": ""
+    "name": "",
     "responses": [{
         "body": "",
         "prompt": {},
